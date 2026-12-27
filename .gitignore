@@ -1,0 +1,6 @@
+wazuh-install-files.tar
+*.tar
+*.pem
+*.key
+*wordlist*
+words.txt
