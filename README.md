@@ -110,7 +110,7 @@ then run the attacks from Kali and watch the alerts in the dashboard.
   setup scales to many endpoints without per-host config.
 - Active response (auto-blocking on brute force) and Sentinel-Linux audit
   integration are scoped but deferred.
-- The ruleset also includes a Sentinel-Linux integration chain (rules100200–100203) that ingests findings from my own Linux audit tool (github.com/Thunderk3g/sentinel-linux) and escalates high-severity failures. The rules are written and in place; wiring Sentinel in as a live data source is the next iteration.
+- The ruleset also includes a Sentinel-Linux integration chain (rules100200–100203) that ingests findings from my own Linux audit tool (github.com/RocketZa/sentinel-linux) and escalates high-severity failures. The rules are written and in place; wiring Sentinel in as a live data source is the next iteration.
 
 ## Acknowledgements
 
